@@ -1,0 +1,40 @@
+.affiliate-section {
+  flex: 1;
+  padding: 20px;
+  background: white;
+  margin-right: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  max-width: 300px;
+}
+
+.affiliate-title {
+  color: #333;
+  border-bottom: 2px solid #3a3a3a;
+  padding-bottom: 10px;
+  margin-bottom: 20px;
+}
+
+.affiliate-item {
+  margin-bottom: 20px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid #eee;
+}
+
+.affiliate-item:last-child {
+  border-bottom: none;
+  margin-bottom: 0;
+  padding-bottom: 0;
+}
+
+.affiliate-item img {
+  width: 100%;
+  border-radius: 5px;
+  margin-bottom: 10px;
+}
+
+.affiliate-item p {
+  font-size: 0.9rem;
+  color: #555;
+  margin: 0;
+}
